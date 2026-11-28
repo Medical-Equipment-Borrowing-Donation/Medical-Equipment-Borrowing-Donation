@@ -102,7 +102,7 @@ Review of existing ways people get medical equipment (social media groups, hospi
 ### 2. Survey
 A survey of people who needed medical equipment and people who own unused equipment, to understand their needs, difficulties, and what would make them trust a donation website.
 
-- 🔗 **Survey link:** [Survey](https://forms.gle/EwJ1CaF61a8VD4WJ8)
+- 🔗 **Survey link:** [Survey](https://forms.gle/KiSk4G8PqdbpdDuw9)
 
 ### 3. Personas
 User personas built from the research: **Receiver** and **Donor**, each with goals, frustrations, and needs from the platform.
