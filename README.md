@@ -102,5 +102,5 @@ Information architecture, site map, user flows, wireframes (low, mid, and high f
 ### 5. Project Infographic
 A one-page overview of Medically: the idea, problem, user roles, design process, KPI targets, deliverables, and future plans.
 
-- 🖼️ **Infographic:** [Medically Project Infographic](Medically-Depi-Poster.pf)
+- 🖼️ **Infographic:** [Medically Project Infographic](Medically-Infographic.pf)
 ---
