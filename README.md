@@ -68,31 +68,16 @@ A website that connects **donors** (people with spare equipment) with **receiver
 
 | Member | Responsibilities |
 |---|---|
-| **Noureen** | Survey, donor persona, donor user flow, low / mid / high fidelity, donor and receiver dashboard, About Us page, Mobile App |
-| **Rahma** | Survey, donor persona, donor IA, low / mid / high fidelity, Donation From page, Borrowing form page, Mobile App |
-| **Mamdouh** | Survey, receiver persona, site map and IA, low / mid / high fidelity, homepage, sign in, sign up pages, Mobile app |
-| **Aya** | Survey, donor persona, receiver IA, low / mid / high fidelity, Trust and sign in page, FAQ page, Mobile app |
-| **Marwa** | Survey, receiver persona, receiver user flow, low / mid / high fidelity, marketplace page, contact us page, Mobile app |
-| **Omar** | Survey, receiver persona, community page |
+| **Noureen** | Survey, donor persona, donor user flow, low / mid / high fidelity, donor and receiver dashboard, About Us page, Responsive Pages, Mobile App, Case Study |
+| **Rahma** | Survey, donor persona, donor IA, low / mid / high fidelity, Donation From page, Borrowing form page, Responsive Pages, Mobile App, coming soon, loading and Error animations |
+| **Mamdouh** | Survey, receiver persona, site map and IA, low / mid / high fidelity, homepage, sign in, sign up pages, Responsive Pages, Mobile app, Case Study |
+| **Aya** | Survey, donor persona, receiver IA, low / mid / high fidelity, Trust and sign in page, FAQ page, Responsive Pages, Mobile app, Infograph |
+| **Marwa** | Survey, receiver persona, receiver user flow, low / mid / high fidelity, marketplace page, contact us page, Responsive Pages, RTL, Mobile app |
+| **Omar** | Survey, receiver persona, community page, Responsive Pages, Cover Page and  Mobile App |
 
 ---
 
-## 6. KPIs
-
-| KPI | Target |
-|---|---|
-| Survey responses collected | ≥ 50 |
-| Usability test task completion rate (donate, request, sign up) | ≥ 90% |
-| Time to complete the Add Listing flow | < 5 minutes |
-| Clicks from homepage to send a request | ≤ 4 |
-| User satisfaction (usability test) | ≥ 4 / 5 |
-| Screens designed vs. planned pages | 100% |
-| Design consistency (components and styles reused across pages) | 100% |
-| Accessibility (text contrast, WCAG AA) | Pass |
-
----
-
-## 7. Project Files
+## 6. Project Files
 
 ### 1. Competitor Analysis
 Review of existing ways people get medical equipment (social media groups, hospitals, equipment shops, other donation platforms), comparing what they offer and where they fall short.
@@ -110,12 +95,12 @@ User personas built from the research: **Receiver** and **Donor**, each with goa
 - 📄 **PDF:** [User Personas](Donor-Receiver-PESRSONA.pdf)
 
 ### 4. Design & Prototype
-Information architecture, site map, user flows, wireframes (low, mid, and high fidelity), design system, and the interactive prototype.
+Information architecture, site map, user flows, wireframes (low, mid, and high fidelity), design system, Case Study, Mobile App, Infographic and the interactive prototype.
 
 - 🔗 **Figma:** [Figma Design](https://www.figma.com/design/bdGKcyZLmqQT0kX2UEth6p/MEDICALLY?node-id=0-1&t=XFVGFvhmBMRAbNVq-1)
 
 ### 5. Project Infographic
 A one-page overview of Medically: the idea, problem, user roles, design process, KPI targets, deliverables, and future plans.
 
-- 🖼️ **Infographic:** [Medically Project Infographic](Medically – DEPI Poster.pdf)
+- 🖼️ **Infographic:** [Medically Project Infographic](Medically-Depi-Poster.pf)
 ---
