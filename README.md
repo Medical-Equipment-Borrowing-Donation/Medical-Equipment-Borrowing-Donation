@@ -112,6 +112,6 @@ User personas built from the research: **Receiver** and **Donor**, each with goa
 ### 4. Design & Prototype
 Information architecture, site map, user flows, wireframes (low, mid, and high fidelity), design system, and the interactive prototype.
 
-- 🔗 **Figma:** [https://www.figma.com/design/bdGKcyZLmqQT0kX2UEth6p/MEDICALLY?node-id=0-1&t=xR4JNMs0RUkBMjfd-1]()
+- 🔗 **Figma:** [Figma Design](httpswww.figma.comdesignbdGKcyZLmqQ)
 
 ---
