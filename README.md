@@ -114,4 +114,7 @@ Information architecture, site map, user flows, wireframes (low, mid, and high f
 
 - 🔗 **Figma:** [Figma Design](https://www.figma.com/design/bdGKcyZLmqQT0kX2UEth6p/MEDICALLY?node-id=0-1&t=XFVGFvhmBMRAbNVq-1)
 
+### 5. Project Infographic
+A one-page overview of Medically: the idea, problem, user roles, design process, KPI targets, deliverables, and future plans.
+- 🖼️ **Infographic:** [Medically Project Infographic](Medically–DEPI Poster.pdf)
 ---
