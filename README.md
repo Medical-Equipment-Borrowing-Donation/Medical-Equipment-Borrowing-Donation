@@ -69,11 +69,11 @@ A website that connects **donors** (people with spare equipment) with **receiver
 | Member | Responsibilities |
 |---|---|
 | **Noureen** | Survey, donor persona, donor user flow, low / mid / high fidelity, donor and receiver dashboard, About Us page, Responsive Pages, Mobile App, Case Study |
-| **Rahma** | Survey, donor persona, donor IA, low / mid / high fidelity, Donation From page, Borrowing form page, Responsive Pages, Mobile App, coming soon, loading and Error animations |
+| **Rahma** | Survey, donor persona, donor IA, low / mid / high fidelity, Donation From page, Borrowing form page, Responsive Pages, Mobile App, Mobile app intro, Mobile app onboarding, coming soon, loading and Error animations |
 | **Mamdouh** | Survey, receiver persona, site map and IA, low / mid / high fidelity, homepage, sign in, sign up pages, Responsive Pages, Mobile app, Case Study |
 | **Aya** | Survey, donor persona, receiver IA, low / mid / high fidelity, Trust and sign in page, FAQ page, Responsive Pages, Mobile app, Infograph |
 | **Marwa** | Survey, receiver persona, receiver user flow, low / mid / high fidelity, marketplace page, contact us page, Responsive Pages, RTL, Mobile app |
-| **Omar** | Survey, receiver persona, community page, Responsive Pages, Cover Page and  Mobile App |
+| **Omar** | Survey, receiver persona, community page, community page Responsive , Cover Page |
 
 ---
 
