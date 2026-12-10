@@ -73,7 +73,7 @@ A website that connects **donors** (people with spare equipment) with **receiver
 | **Mamdouh** | Survey, receiver persona, site map and IA, low / mid / high fidelity, homepage, sign in, sign up pages, Responsive Pages, Mobile app, Case Study |
 | **Aya** | Survey, donor persona, receiver IA, low / mid / high fidelity, Trust and sign in page, FAQ page, Responsive Pages, Mobile app, Infograph |
 | **Marwa** | Survey, receiver persona, receiver user flow, low / mid / high fidelity, marketplace page, contact us page, Responsive Pages, RTL, Mobile app |
-| **Omar** | Survey, receiver persona, community page, community page Responsive , Cover Page |
+| **Omar** | Survey, receiver persona, community page, Responsive Pages, Cover Page |
 
 ---
 
